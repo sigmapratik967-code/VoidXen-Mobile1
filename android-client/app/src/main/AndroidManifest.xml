@@ -10,7 +10,7 @@
         android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.voidxen.mobilerp.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -19,5 +19,6 @@
             </intent-filter>
 
         </activity>
+
     </application>
 </manifest>
